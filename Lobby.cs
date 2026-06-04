@@ -10,7 +10,7 @@ namespace LobbyStoragePlugin
     public class LobbyStorageUltimate : TerrariaPlugin
     {
         public override string Name => "Lobby Storage Ultimate (Invis + MultiChest)";
-        public override string Author => "AI Collaborator & You";
+        public override string Author => "Rext.net";
         public override string Description => "Изоляция игроков в лобби и одновременный доступ к сундукам при отключенном SSC.";
         public override Version Version => new Version(1, 2, 0, 0);
 
